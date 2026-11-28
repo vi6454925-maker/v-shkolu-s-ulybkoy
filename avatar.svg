@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><title>В школу с улыбкой</title>
+<!-- viora studio × badVIno · https://t.me/VioraStudio -->
+<circle cx="512" cy="512" r="512" fill="#1B1230"/><circle cx="512" cy="512" r="490" fill="none" stroke="#FFF6EC" stroke-opacity=".14" stroke-width="8"/>
+<circle cx="512" cy="512" r="300" fill="#FFC531" opacity=".16"/>
+<g stroke="#FFC531" stroke-width="46" stroke-linecap="round"><line x1="842.0" y1="512.0" x2="932.0" y2="512.0"/><line x1="797.8" y1="677.0" x2="854.1" y2="709.5"/><line x1="677.0" y1="797.8" x2="722.0" y2="875.7"/><line x1="512.0" y1="842.0" x2="512.0" y2="907.0"/><line x1="347.0" y1="797.8" x2="302.0" y2="875.7"/><line x1="226.2" y1="677.0" x2="169.9" y2="709.5"/><line x1="182.0" y1="512.0" x2="92.0" y2="512.0"/><line x1="226.2" y1="347.0" x2="169.9" y2="314.5"/><line x1="347.0" y1="226.2" x2="302.0" y2="148.3"/><line x1="512.0" y1="182.0" x2="512.0" y2="117.0"/><line x1="677.0" y1="226.2" x2="722.0" y2="148.3"/><line x1="797.8" y1="347.0" x2="854.1" y2="314.5"/></g>
+<circle cx="512" cy="512" r="262" fill="#FFC531"/>
+<ellipse cx="428" cy="468" rx="30" ry="42" fill="#1B1230"/><ellipse cx="596" cy="468" rx="30" ry="42" fill="#1B1230"/>
+<circle cx="366" cy="572" r="32" fill="#FF6F91" opacity=".75"/><circle cx="658" cy="572" r="32" fill="#FF6F91" opacity=".75"/>
+<path d="M396 556 Q512 690 628 556" fill="none" stroke="#1B1230" stroke-width="40" stroke-linecap="round"/>
+</svg>
